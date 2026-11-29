@@ -40,8 +40,8 @@ and the other non-resonant.
 
 (defun step-stream (step f y0 dt)
   (labels ((gen (y tn)
-		(cons-stream y
-			     (gen (funcall step f tn y dt) (+ tn dt)))))
+                (cons-stream y
+                             (gen (funcall step f tn y dt) (+ tn dt)))))
     (gen y0 0d0)))
 
 (defun vadd (a b) (mapcar #'+ a b))
@@ -50,13 +50,11 @@ and the other non-resonant.
 ;; The fourth-order Runge-Kutta method
 (defun rk4 (f tn y dt)
   (let* ((h2 (/ dt 2))
-	 (k1 (funcall f tn y))
-	 (k2 (funcall f (+ tn h2) (vadd y (vscale h2 k1))))
-	 (k3 (funcall f (+ tn h2) (vadd y (vscale h2 k2))))
-	 (k4 (funcall f (+ tn dt) (vadd y (vscale dt k3)))))
-    (vadd y (vscale (/ dt 6)
-		    (vadd (vadd k1 (vscale 2 k2))
-			  (vadd (vscale 2 k3) k4))))))
+         (k1 (funcall f tn y))
+         (k2 (funcall f (+ tn h2) (vadd y (vscale h2 k1)))) 
+         (k3 (funcall f (+ tn h2) (vadd y (vscale h2 k2))))
+         (k4 (funcall f (+ tn dt) (vadd y (vscale dt k3)))))
+    (vadd y (vscale (/ dt 6) (vadd (vadd k1 (vscale 2 k2)) (vadd (vscale 2 k3) k4))))))
 
 ;; Resonant system
 (defun res (tn s)
@@ -70,7 +68,7 @@ and the other non-resonant.
 ;; y/x^2 at time tt, starting from (0.5,0)
 (defun yx2 (f tt)
   (let ((s (stream-ref (step-stream #'rk4 f (list 0.5d0 0d0) 0.01d0)
-		       (round (/ tt 0.01d0)))))
+                       (round (/ tt 0.01d0)))))
     (/ (second s) (expt (first s) 2))))
 
 (format t "~6a ~12a ~12a~%" "t" "resonant" "non-resonant")
