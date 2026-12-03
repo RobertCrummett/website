@@ -2,11 +2,15 @@
 
 My name is [Robert] Nate Crummett.
 
-I am a geophysics PhD candidate at the Colorado School of Mines. Currently I am
-fascinated by computers, math, and mineral exploration. I started at Mines after
-two years of field work for Zonge. My goal is to produce simple, effective
+I am a geophysics PhD candidate, trained by Dr.~Mengli~Zhang and Dr.~Yaoguo~Li
+at the Colorado School of Mines. I am fascinated by computers, mathematical
+physics, and mineral exploration. My goal is to produce simple, effective
 solutions to complicated engineering problems in the mineral exploration
 landscape.
+
+Got a tricky job? Shoot me an email, and we can talk on the line if you are
+serious. #underline[Routine inversions are not considered tricky]. Call me when
+you need a better tide correction or something.
 
 = Links
 
