@@ -9,8 +9,8 @@ solutions to complicated engineering problems in the mineral exploration
 landscape.
 
 Got a tricky job? Shoot me an email, and we can talk on the line if you are
-serious. #underline[Routine inversions are not considered tricky]. Call me when
-you need a better tide correction or something.
+serious. #underline[The majority of inversions are not considered tricky].
+Throw up the bat signal when you need a better tide correction or something.
 
 = Links
 
