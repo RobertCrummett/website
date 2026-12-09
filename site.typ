@@ -24,7 +24,7 @@
 
 // Index: hand-written bio and links, then the generated list of thoughts.
 #page("index.html", site-name, heading: site-name,
-  description: "Robert Nate Crummett is a geophysics PhD student at the Colorado School of Mines. Notes on math, computing, and mineral exploration.")[
+  description: "Robert Nate Crummett is a geophysics PhD candidate at the Colorado School of Mines. Notes on math, computing, and mineral exploration.")[
   #include "index.typ"
 
   = Thoughts
